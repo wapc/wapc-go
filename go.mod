@@ -4,6 +4,6 @@ go 1.23.0
 
 toolchain go1.23.4
 
-require github.com/Workiva/go-datastructures v1.1.5
+require github.com/Workiva/go-datastructures v1.1.7
 
 require github.com/stretchr/testify v1.10.0 // indirect
